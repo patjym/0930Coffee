@@ -771,7 +771,7 @@ const actions = {
       await info("Staff password changed", "Tell your staff the new password.");
     } catch (e) { await info("Could not change password", e.message); }
   },
-  "walkin": () => { location.hash = "menu"; },
+  "track": () => { location.hash = "track"; },
   "go-checkout": () => {
     if (cartCount() === 0) info("Cart is empty", "Your cart is empty. Please add an item first.");
     else location.hash = "checkout";
