@@ -510,3 +510,5 @@ body:not([data-role="Admin"]) .admin-only { display: none !important; }
 }
 .item .art { flex: 1; min-height: 104px; }
 .item .choices.many .chip { flex: 1 1 calc(50% - 6px); }
+
+.who-box { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.3; padding-left: 6px; }
